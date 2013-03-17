@@ -1,1 +1,1 @@
-Welcome to the DSpellCheck wiki!
+Download latest version: [DSpellCheck.dll](http://goo.gl/OYqRO), Built:![TimeStamp](https://dl.dropbox.com/s/fyfnhwj1bdk3cth/DSpellCheck_dll_timestamp.png)
