@@ -1,6 +1,6 @@
 ### Stable versions
 v 1.1.3: [DSpellCheck.dll](http://goo.gl/6SkFG), Built:![TimeStamp]
-(dl.dropbox.com/s/llj8s4canqu0e6s/DSpellCheck_dll_timestamp.png)
+(https://dl.dropbox.com/s/llj8s4canqu0e6s/DSpellCheck_dll_timestamp.png)
 
 v 1.1.2: [DSpellCheck.dll](http://goo.gl/Auip5), Built:![TimeStamp](https://dl.dropbox.com/s/nt9x7m4q831usyr/DSpellCheck_dll_timestamp.png)
 
