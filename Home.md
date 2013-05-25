@@ -1,4 +1,8 @@
-### Stable versions
+### Stable version
+v1.2.0: [DSpellCheck.dll](http://goo.gl/vakNV), Built on:![TimeStamp]
+(https://dl.dropbox.com/s/mz4i4273cz85329/DSpellCheck_dll_timestamp.png)
+
+##### Old Stable versions
 v1.1.7: [DSpellCheck.dll](http://goo.gl/ZqSGb), Built on:![TimeStamp]
 (https://dl.dropbox.com/s/s7hgrim4hs9ee4e/DSpellCheck_dll_timestamp.png)
 
@@ -18,5 +22,5 @@ v 1.1.2: [DSpellCheck.dll](http://goo.gl/Auip5), Built on:![TimeStamp](https://d
 
 v 1.0.0: [DSpellCheck.dll](http://goo.gl/WMyP0), Built on:![TimeStamp](https://dl.dropbox.com/s/7bhfut4689bqnuw/DSpellCheck_dll_timestamp.png)
 
-### Developer version
+#### Developer version
 Download latest version: [DSpellCheck.dll](http://goo.gl/OYqRO), Built on:![TimeStamp](https://dl.dropbox.com/s/fyfnhwj1bdk3cth/DSpellCheck_dll_timestamp.png)
