@@ -2,7 +2,7 @@
 
 ##### Table of Contents
 1. [Intro](#Intro)
-2. [Short description of basic functionality](#Short_desc)
+2. [Short description of basic functionality](#Short_Desc)
 3. [More Elaborate Description](#Long_Desc)
 
 
@@ -37,4 +37,3 @@ Even though functionality and interface of these dialogs is fairly simple I will
 
 The next menu item is "Settings..." where you can customize a lot of stuff which I will describe in next chapter.
 And the final one is standard "About" dialog where you can get info about plugin's version, name of the author, GitHub page link and such.
-
