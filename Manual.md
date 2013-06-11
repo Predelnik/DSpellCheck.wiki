@@ -8,7 +8,7 @@ First things first, DSpellCheck was started as the project which should have eve
 _All the hotkeys described here could be change through standard Notepad++ means._
 
 ## Short description of basic functionality
-Plugin works like most of spell-checking plugins these days, it just underlines every word which misspelled or seems to be misspelled from speller point of view. When you see that this things are happening you can put your mouse cursor over this word and then little red box will appear under it, which you can click and context menu with some suggestions for misspelled word plus two standard options (Add to user dictionary, Ignore for Current Session):
+Plugin works like most of spell-checking plugins these days, it just underlines every word which misspelled or seems to be misspelled from speller point of view. When you see that the word is being underlined you can put your mouse cursor over this word and then little red box will appear under it, which you can click and context menu with some suggestions for misspelled word plus two standard options (Add to user dictionary, Ignore for Current Session):
 
 ![Example of basic plugin usage](Basic.gif)
 
