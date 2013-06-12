@@ -5,7 +5,9 @@
 2. [Short description of basic functionality](#Short_Desc)
 3. [More Elaborate Description](#Long_Desc)
     1. [Plugin Menu](#Plugin_Menu)
-
+    2. [Settings Dialog](#Settings_Dialog)
+        1. [Page "Simple"](#Simple_Page)
+        2. [Page "Advanced"](#Advanced_Page)
 
 ## <a name="Intro"/> 1. Intro
 
@@ -57,3 +59,57 @@ Now we quickly describe all the options available there:
 5. __Settings...__ - Here you can customize a lot of stuff for plugin's work which I will describe in the next chapter. If everything works good for you, you shouldn't bother yourself with messing with this dialog too much.
 
 6. __About...__ - standard dialog where you can get info about plugin's version, name of the author, GitHub page link and such.
+
+### <a name="Settings_Dialog"/>2. Settings Dialog
+#### <a name="Simple_Page"/>1. Page "Simple"
+
+![Settings: Page "Simple"](Settings_Simple.png)
+
+1. __Library Combo Box__ - basically it gives you the choice between two major spell-checking libraries which can be used in __DSpellCheck__ - _Hunspell_ and _Aspell_. The one selected by default is _Hunspell_ and it doesn't require anything (except perhaps dictionaries) to be installed. For using another choice - _Aspell_ you have to install _Aspell_ library and some dictionaries for it, it you don't know what is Aspell and how to use it, you better abstain from it, though. 
+
+    _But anyway I will give short info about using Aspell here, you may skip it, if you don't care about it:_
+
+    ![Settings: Settings for Aspell](Aspell_Settings.png)
+    * You just have basically only one option if you're using Aspell and it's path to Aspell library (most likely it's called _aspell-15.dll_), which is by default installation placed in Aspell folder in bin directory, though if you installed it through normal means __DSpellCheck__ should find it by itself from your registry. Even if you accidentally change it manually you can always click on "Reset to Default" so __DSpellCheck__ will try his luck in finding it once again, if library was found successfully, _Aspell_ status should indicate that everything is OK, though you should have at least one dictionary for it, otherwise status will be "No dictionaries", link to _Aspell_ itself and it's dictionaries is also presented. If library wasn't found status will indicate it:
+
+    ![Settings: Settings for Aspell - Failure](Aspell_Settings_Fail.png)
+
+    _Further we will describe settings for Hunspell and then move on to settings for both libraries_
+
+2. __Path__ setting is pretty straightforward, you can just choose the directory which is or will be used as storage for Hunspell dictionary files.
+3. Combo box with settings __For All Users__ and __For Current User__ - there are actually 2 paths stored in __DSpellCheck__ which switched by this combo box - the first one should be used as the one for all users and the second one as for the only current user (possibly with easy access and stuff like that). You have to remember that even if you can download dictionaries to the path __For All Users__ user dictionaries will still be placed in the path __For Current User__ anyway.
+4. __Reset to Default__ - simply resets the path to the one being considered as default one. Defaults depend on previous combo box selection though, _for the current user_ default will be _%NPP_PLUGIN_CONFIG_DIR%\Hunspell_, which is probably something like _%appdata%\Notepad++\plugins\config\Hunspell_ and _for all users_ default is ".\plugins\config\Hunspell" which is directory inside Notepad++ directory. For the package they are the same but don't worry then you can consider all dictionaries available for all users.
+5. __Download Dictionaries__ calls dialog with the same name as in __Change Current Language__ menu
+6. __Remove Dictionaries__ calls dialog with the same name as in __Change Current Language__ menu
+
+    _These dialogs will be described further_
+
+7. __Decode Lang. Names__ - option to translate Language Names in Hunspell to more user friendly format (i.e. "en_GB" to "English (Great Britain)") or not. It's turned on by default, you can always turn it off if you don't like it.
+8. __Unified User Dictionary__ - determines will every word, added to user dictionary, be stored in one unified user dictionary or different one for each language will be used. By default it turned off, even though the plugin behavior in older versions was to store everything in one file. But both types of dictionaries will be loaded anyway, so don't worry, these setting would affect only newly added words.
+
+    _Next there are options valid for both libraries:_
+9. __Language__ - it's language you want to use spell-checker with, it's almost no different from the one in __Change Current Language__, the only difference though is that each time you select __Multiple Languages...__ item, the dialog for choosing which languages will be used in this mode will appeer. (the same as pressing __Set Multiple Languages...__ in __Change Current Language__). 
+
+10. __Max number of suggestions__ - determines how much space of your context menu you would like to permit to be filled with suggestions, a lot of time though number of suggestions will be less than this option allows so all of them will be shown.
+
+11. __File types__ - You can use spell-checker only for some specific file types (for this option you should check __Check Only Those__) or ignore some of the specific file types (in that case you should check __Check Only NOT Those__). You could describe files you want to ignore or check only using standard wild card syntax and file name (i.e. _abcd.txt_) will be matched with it, for common example you could ignore _".gitignore"_ file because there is totally no sense in checking it, on the opposite you could check only _"*.txt;*.html;*.tex"_ files, this choice is up to you.
+
+12. __Check only comments and strings__ - very important feature but there is not much of a reason to turn it off, since all it does - it just makes spell-checker search mistakes only if text is written in string, comment or simple text (based on _syntax highlighting_) so it skips all the keywords. And because all of these good stuff comes of course from syntax highlighting to use it you shouldn't turn it off. The bad stuff is that it doesn't for now work with _User-Defined Languages_ (this will hopefully be fixed in the future releases)
+
+13. __Suggestion Control__ combo box - for suggestions you can choose either using special button appearing under underlined words (which I introduced in the beginning) or put suggestions and other items into Notepad++ standard context menu. Actually Notepad++ menu isn't that big (like for example in Microsoft Visual Studio) so the second choice is pretty much reasonable.
+
+#### <a name="Advanced_Page"/>2. Page "Advanced"
+The first thing is delimiters, it's just the list of symbols which will be used by spell-checker to separate words, you may want to remove or add some specific ones for your singular case, you should remember though that standard whitespace symbols like space, tab, carriage return and new line will be always considered as word delimiters to make things easier for spell-checker. The other thing for adding Unicode symbols you can either copy them directly or use standard \uXXXX escape combination where XXXX is Unicode hexadecimal code of the symbol. 
+
+Typing Recheck Delay. This settings determines how fast the text will be rechecked after you change something in it, either by inputting or removing something, pressing control+z and so on. This settings just controls that word would not be underlined while you are still typing, so you tune it to make it comfortable for you typing speed.
+
+Buffer Size for Find Next/Prev. Mistake (Kb): Setting that does not matter very much, I added it mostly for debugging purposes. What it's doing is changing the size of how much memory will be used in process of searching for next mistake in document
+
+Ignore Words settings - Actually the default settings here are pretty good, but you may wish changing, "Containing Numbers" -- if word contain any of digits and this one is checked word will not be underlined, "Starting with Capital Letter" - if word starts from capital letter it will not be underlined, but remember that it also affects beginning of sentences, so be careful with this one, sometimes it's better to add all names which start with capital letter to user dictionary. "Having Not First Capital Letter" - if word contains capital letter anywhere except it's beginning it would be ignored, it's very useful for standard variable names which sometimes can be found in program comments like LengthOfAllRoads, "All Letters Capital" - you may want to not ignore words in previous case but ignore words which have all letters capital, like some abbreviations or some stuff like it. The next setting is having underline (low line) sign in them, this words are actually used often in names of variables of functions too (like length_of_all_roads) so it has a sense to ignore such words too. "That Start or End with '" - this setting was mostly added 'cause Aspell handle words like this really bad, it just does nothing when you try to add them to dictionary, but anyway most of Hunspell dictionaries don't contain words like this too so you'll have to add them manually.
+
+Underline Style - Simple as it goes, you can choose color and style in which your misspellings will be underline, all of it is taken directly from scintilla abilities, so there's not much to be proud of, hehe :)
+
+Suggestions Button Options - You can choose it's size and transparency depending on your resolution and annoyance it gave you (you can make it almost invisible, that's a great power!), not that it matters very much, but you may like to use it.
+
+Conversion Settings - There are just 2 options, the first one is for Cyrillic and probably only for Russian language, shortly, there is common problem with so-called "yo" letter which is written as e in a lot of cases, so for that reason some dictionaries doesn't contain it, but it was always bothering me why if people writing words correctly (with using yo) should get their word underlined as a mistake, so I added this option, so people who prefer to write and not to write yo may both use "yoless" dictionaries and feel fine.
+The second option is better to stay checked as default, it converts typographic apostrophe(If I remember name correctly) to normal one, there are a lot of Unicode texts where this apostrophe used instead of normal one, but since dictionaries don't bother much about it (some of them actually have encoding without that symbol) so it's better just to convert it to normal one and live happy.
