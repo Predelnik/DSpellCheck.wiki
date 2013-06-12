@@ -9,6 +9,11 @@
         1. [Page _"Simple"_](#Simple_Page)
         2. [Page _"Advanced"_](#Advanced_Page)
     3. [Select Multiple Languages Dialog ](#Select_Multiple_Languages_Dialog)
+    4. [Download Dictionaries Dialog](#Download_Dictionaries_Dialog)
+    5. [Remove Dictionaries Dialog](#Remove_Dictionaries_Dialog)
+    6. [About Dialog](#About_Dialog)
+4. [Building DSpellCheck](#Building)
+5. [Thanks](#Thanks)
 
 ## <a name="Intro"/> 1. Intro
 
@@ -128,8 +133,50 @@ Now we quickly describe all the options available there:
     2. The second option is better to stay checked as default, it converts _typographic apostrophe_ (If I remember name correctly) to normal one, there are a lot of Unicode texts where this apostrophe used instead of normal one, but since dictionaries don't bother much about it (some of them actually have encoding without that symbol) so it's better just to convert it to normal one and live happy.
 
 ### <a name="Select_Multiple_Languages_Dialog"/>3. Select Multiple Languages Dialog 
-
 ![Select Multiple Languages Dialog](Select_Multiple_Languages.png)
 
 That's easiest dialog I've seen in my life, there's warning on top which you can read and ignore mostly (actually I described it at the beginning), list of languages with check boxes (you can press on the language name also) and standard buttons OK and Cancel with obvious functions, so there is nothing hard about it, you just can select multiple languages you'd like to use (considering drawbacks it can give to you).
+
+### <a name="Download_Dictionaries_Dialog"/>4. Download Dictionaries Dialog
+
+![Download Dictionaries Dialog](Download_Dictionaries.png)
+
+That's a little bit more complicated dialog. On top you can see name of server with directory pointing to some _OpenOffice_ mirror (I added 3 predefined mirrors, hope they will not sue me for that :) ), anyway - you can choose which one to use it based on your download speed from them (possibly results are different for different parts of the world). Also you can input your own server names from which 3 last will be saved and added to this combo box for as long as you need them (Just remember that you have to write full _ftp_ address pointing to the directory where zipped dictionaries are). Anyway if address was resolved successfully and path was pointing to ftp server with anonymous access (I'm not very sure about proxy settings, but it should actually use settings from your _Internet Explorer_, so you will set it there you'll hopefully be fine), also if path was pointing to directory full of zipped files some which were recognized as Hunspell dictionaries by the name, they will be feed into list box with check boxes after some time taken by doing a request. Check box __Show Only Recognized Ones__ makes visible only languages that can be resolved to user friendly name (even if __Decode Lang. Names__ is turned off). Check box __Install For All Users__ just makes dictionary installed to __For All Users__ dictionary directory. OK after all of that stuff your actions are pretty easy you just have to select some languages by checking them and then press install selected, most likely progress bar will appear, where you can cancel all that stuff or wait silently 'till download will be finished, then the message will appear about which dictionaries were successfully installed (remember you should have access to dictionary directory). Everything should work fine, the only thing you should probably remember for advanced usage is that the only stuff this simple downloader does with .zip file is - it searches for matching by name .aff and .dic files in it's root dir and then extracts them and copies to your dictionary directory. All operations are being done in temp directory and all the intermediary stuff will be erased if no error has happened. OK that's it, mostly the only thing you should know is that basic usage is very simple and gives you ability to download a lot of dictionaries.
+
+### <a name="Remove_Dictionaries_Dialog"/>5. Remove Dictionaries Dialog
+
+![Remove Dictionaries Dialog](Remove_Dictionaries.png)
+
+Almost as simple as choosing multiple dictionaries, just choose dictionaries with check boxes and they will hopefully be removed. Check box __Remove Corresponding User Dictionaries__ remove user dictionaries corresponding to actual dictionaries, by default it's turned off, 'cause you will most likely prefer to save them for future usage. Without clicking on check box __Remove Dictionaries installed for All Users__ dictionaries which have [!For All Users!] in their title will not be removed but will be silently ignored, this is done so you would not accidentally spoil the dictionary, someone else have some use for. I added the ability to remove dictionaries, so user wouldn't bother to check dictionary directory (or even 2 directories) manually at all.
+
+### <a name="About_Dialog"/>6. About Dialog
+
+![About Dialog](About_Dialog.png)
+
+There is not much to tell about this dialog, it is simple basic about dialog telling standard info about __DSpellCheck__.
+
+## <a name="Building"/> 4. Building DSpellCheck
+Thankfully nowadays building __DSpellCheck__ is easiest thing ever, all you need to do is download __CMake__, have some version __Visual Studio__ (totally no matter which, starting probably from _2005_), possibly version for MinGW could be usr after a little fixing, but I guess no one needs one anyway. OK after all of that, you just need to clone repository to some folder, create folder named either bld, build or bin inside it (actually you have only these 3 choices without changing .gitignore), then you just need to run __cmake-gui__ and select __"path-to-repository\name-of-created-directory"__ as binary path and "path-to-repository" as source directory then press configure and make. Most likely solution __DSpellCheck.sln__ and project files for several projects statically linked into it will be created, after all of that you just need to compile it, build it and you ready to go, dlls for debug and release versions will appear in your binary directory inside Debug and Release folders respectfully.
+
+There is also a way for easy debugging with Notepad++ - All you need is choose __DEBUG_OUT_PATH__ variable in __cmake-gui__ to your Notepad++ plugin folder, like this:
+
+![Cmake settings](Cmake.png)
+
+And then in __Visual Studio__, right-click on ALL_BUILD go to something like Debugging->Command and choose a path to your Notepad++ executable file:
+
+![Msvc settings](Msvc_Debugger_Settings.png)
+
+## <a name="Thanks"/> 5. Thanks
+Thanks to everyone who supported or inspired me on doing this project, more specifically:
+
+* Karim Sharif for writing SquigglySpellCheck which served me as inspiration, which allowed me to make a start
+* Noah Richards for his spell checker for Visual Studio and blog posts about it.
+* Jens Lorenz for creating original Notepad++ spell checker, I took some bits of code from there too 
+* Neil Hodgson and others for creating Scintilla and adding possibilities for amazing word indication
+* David MacDermot for writing simple window class to make a list box with check boxes using winapi
+* László Németh for making Hunspell
+* Kevin Atkinson for making Aspell
+* Authors of commonly used libs such as libiconv, zlib, minizip.
+* don.ho and rest of the Notepad++ team for making Notepad++
+* And of course all the people who gave me C++ knowledge and supported me...
 
