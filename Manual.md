@@ -128,4 +128,8 @@ Now we quickly describe all the options available there:
     2. The second option is better to stay checked as default, it converts _typographic apostrophe_ (If I remember name correctly) to normal one, there are a lot of Unicode texts where this apostrophe used instead of normal one, but since dictionaries don't bother much about it (some of them actually have encoding without that symbol) so it's better just to convert it to normal one and live happy.
 
 ### <a name="Select_Multiple_Languages_Dialog"/>3. Select Multiple Languages Dialog 
+
+![Select Multiple Languages Dialog](Select_Multiple_Languages.png)
+
 That's easiest dialog I've seen in my life, there's warning on top which you can read and ignore mostly (actually I described it at the beginning), list of languages with check boxes (you can press on the language name also) and standard buttons OK and Cancel with obvious functions, so there is nothing hard about it, you just can select multiple languages you'd like to use (considering drawbacks it can give to you).
+
