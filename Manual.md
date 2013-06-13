@@ -158,6 +158,8 @@ There is not much to tell about this dialog, it is simple basic about dialog tel
 ## <a name="Building"/> 4. Building DSpellCheck
 Thankfully nowadays building __DSpellCheck__ is easiest thing ever, all you need to do is download __CMake__, have some version __Visual Studio__ (totally no matter which, starting probably from _2005_), possibly version for MinGW could be usr after a little fixing, but I guess no one needs one anyway. OK after all of that, you just need to clone repository to some folder, create folder named either bld, build or bin inside it (actually you have only these 3 choices without changing .gitignore), then you just need to run __cmake-gui__ and select __"path-to-repository\name-of-created-directory"__ as binary path and "path-to-repository" as source directory then press configure and make. Most likely solution __DSpellCheck.sln__ and project files for several projects statically linked into it will be created, after all of that you just need to compile it, build it and you ready to go, dlls for debug and release versions will appear in your binary directory inside Debug and Release folders respectfully.
 
+Sometimes you perhaps are gonna get message like "Inconsistent values for /Ym between creation and use of precompiled header" that's because of cmake precompiled header module, the only way to fix this for now is to rebuild DSpellCheck project.
+
 There is also a way for easy debugging with Notepad++ - All you need is choose __DEBUG_OUT_PATH__ variable in __cmake-gui__ to your Notepad++ plugin folder, like this:
 
 ![Cmake settings](Cmake.png)
@@ -179,4 +181,3 @@ Thanks to everyone who supported or inspired me on doing this project, more spec
 * Authors of commonly used libs such as libiconv, zlib, minizip.
 * don.ho and rest of the Notepad++ team for making Notepad++
 * And of course all the people who gave me C++ knowledge and supported me...
-
