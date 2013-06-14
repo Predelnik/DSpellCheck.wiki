@@ -1,3 +1,4 @@
-1. [Main](wiki)
-2. [Downloads](Download)
-3. [Manual](Manual)
+### DSpellCheck Wikia
+* [Main](wiki)
+* [Downloads](Download)
+* [Manual](Manual)
