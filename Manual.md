@@ -179,5 +179,5 @@ Thanks to everyone who supported or inspired me on doing this project, more spec
 * László Németh for making Hunspell
 * Kevin Atkinson for making Aspell
 * Authors of commonly used libs such as libiconv, zlib, minizip.
-* don.ho and rest of the Notepad++ team for making Notepad++
+* Don Ho and rest of the Notepad++ team for making Notepad++
 * And of course all the people who gave me C++ knowledge and supported me...
