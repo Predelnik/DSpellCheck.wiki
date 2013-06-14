@@ -1,4 +1,4 @@
 ### DSpellCheck Wikia
-* [Main](wiki)
-* [Downloads](Download)
-* [Manual](Manual)
+* [Main](https://github.com/Predelnik/DSpellCheck/wiki)
+* [Downloads](https://github.com/Predelnik/DSpellCheck/wiki/Download)
+* [Manual](https://github.com/Predelnik/DSpellCheck/wiki/Manual)
