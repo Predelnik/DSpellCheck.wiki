@@ -121,6 +121,9 @@ Now we quickly describe all the options available there:
     4. __All Letters Capital__ - you may want to not ignore words in previous case but ignore words which have all letters capital, like some abbreviations or some stuff like that. 
     5. **Having _** - this setting is to ignore words having underline (low line) sign in them, the words like this are actually used often in names of variables or functions too (i.e. *length_of_all_roads*) so it has a sense to ignore such words too. 
     6. __That Start or End with '__ - this setting was mostly added because Aspell handle words like this really bad, it just does nothing when you try to add them to dictionary, but anyway most of Hunspell dictionaries don't contain words like this too so most likely you'll have to add them manually.
+
+    7. __One Letter__ - all one letter words counted as spelled right. Could be very useful if you're checking text that contains %d, %s and stuff like that, especially if your language is different from English.
+
 5. __Underline Style__ - here you can choose color and style in which your misspellings will be underline, all of it is taken directly from scintilla abilities, so there's not much to be proud of. Here how all underline styles look like (not all of them could be described actually):
 
     ![Settings: Page "Underline Styles"](Underline_Styles.png)
