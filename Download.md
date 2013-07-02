@@ -1,4 +1,7 @@
 ### Stable versions
+v1.2.6.1:[DSpellCheck.dll](https://www.dropbox.com/s/iv0erwiuhg54wli/DSpellCheck.dll), Built on:![TimeStamp]
+(https://dl.dropbox.com/s/px070e3ixjes048/DSpellCheck_dll_timestamp.png)
+
 v1.2.6:[DSpellCheck.dll](https://dl.dropbox.com/s/x6nzrp5zlucm1v9/DSpellCheck.dll), Built on:![TimeStamp]
 (https://dl.dropbox.com/s/sjud7afkl3jiwln/DSpellCheck_dll_timestamp.png)
 
