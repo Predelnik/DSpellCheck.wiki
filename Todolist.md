@@ -15,6 +15,10 @@ I will fill it gradually, possibly also I will use some marks to identify which 
   * Refactor controller to use some kind of string switch.
   * Refactoring to make code shorter, could be done in many GUI elements.
 4. Possible new features and further modification.
+  * Make ability to do fuzzy flood fill (it's like some soft brush was applied to every pixel)
+  * Make flood fill interactive (area to be filled is changing while user is moving a cursor)
+  * Make magic wand (same as flood fill but for selection)
+  * Make selection brush (as in SAI)
   * Grid - ability to choose exact number of pieces vertically / horizontally
   * Possibly remove all the gray scales modes except by Luma/ by color.
   * Hotkey system. (no idea of realization for now, possibly all actions used by controller should have ability to be hotkeyed (long work))
