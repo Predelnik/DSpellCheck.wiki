@@ -22,6 +22,7 @@ I will fill it gradually, possibly also I will use some marks to identify which 
   * Image map window for navigation. 
   * Write current zoom, rotation somewhere in status bar.
   * Window showing undo history (add undo name argument to finalizeUndo method).
+  * Add pressure stabilization of some sort.
 
 5. UI
   * Possibly make ability to choose look and feel without breaking anything.
