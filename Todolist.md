@@ -1,4 +1,5 @@
-I will fill it gradually, possibly also I will use some marks to identify which stuff were finished/ partially finished
+I will fill it gradually, possibly also I will use some marks to identify which stuff were finished/ partially finished:
+
 1. Finalizing selection, transform, new copy & paste (way to current release)
   * Make Fill, Clear, Invert, Make Grayscale, Blur, Noise to be restricted by Selection.
   * Disable all the stuff needed to be disabled in transformed mode.
