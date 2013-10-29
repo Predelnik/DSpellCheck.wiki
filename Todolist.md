@@ -8,6 +8,7 @@ I will fill it gradually, possibly also I will use some marks to identify which 
 2. Found old bugs.
   * Disable undo, redo while drawing operation is in progress.
   * ~~Rectangle selection is not pixel exact.~~
+  * Currently flood fill applies two times on pictures (it's very bad for undo at least)
 3. Refactoring and optimization
   * Refactoring modes - for now having activeMode, currentMode, curDrawMode is not very much clear.
   * Make project movable at least to enable compilation on Eclipse, IDEA and NetBeans ( figure out stuff about resources)
