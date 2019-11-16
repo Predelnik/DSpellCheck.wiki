@@ -1,0 +1,1 @@
+* [2019-11-16 - Thoughts on performance. (1.4.15)](https://github.com/Predelnik/DSpellCheck/wiki/Perfomance_1_4_15)
